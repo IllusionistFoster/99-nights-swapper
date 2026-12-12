@@ -1,0 +1,16 @@
+{
+  "build": "eetd-a6d9ba",
+  "stack": [
+    "python",
+    "typescript",
+    "ruby"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 774,
+  "rev": "6b8b-199a"
+}
+# 3hfd8b
