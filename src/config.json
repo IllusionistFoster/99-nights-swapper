@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "strict": true,
+    "outDir": "dist"
+  },
+  "include": [
+    "*.ts"
+  ],
+  "rev": "tutp-8d89"
+}
+# 232w8p

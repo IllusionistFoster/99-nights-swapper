@@ -1,0 +1,3 @@
+# runtime pins for 99-nights-swapper (eetd-a6d9ba)
+# 2qu2-f784
+# 5vxd6b
